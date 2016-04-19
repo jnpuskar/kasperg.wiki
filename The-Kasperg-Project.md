@@ -4,7 +4,7 @@ This project attempts to solve the IQLink puzzle game. I received this game as a
 
 As this game belongs to the NP class of computational problems the state space gets huge. This project uses only very light heuristics to judge on the benefit of ech move and therefore there is still a room for major time improvement.  
 
-The algorithm is able to find all the possible solutions to a given game as opposed to the game manual which includes only 1. 
+The algorithm is able to find all possible solutions to a given game as opposed to the game manual which includes only 1. 
 
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/IQLink.jpg)
 
