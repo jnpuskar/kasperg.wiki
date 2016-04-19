@@ -1,6 +1,9 @@
 Welcome to the kasperg wiki!
 
-This project is a simple console application that solves the IQLinks puzzle.
+This project is a simple console application that solves the IQLinks puzzle. To parametrize this game was not trivial, but it can be done via hexagonal projection with rotation of the pieces using addition in modulo 6.
+
+Here's the game:
+![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/IQLink.jpg)
 
 Here is the game setup example (#51)
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/Kasperg51.PNG)
