@@ -1,4 +1,4 @@
-### The Kasperg project
+Welcome to Kasperg wiki!
 
 This project is a simple win32 console application that solves the IQLink puzzle. Finding the proper parametrization of the game was not trivial. At the end I came up with hexagonal model that implements rotation of pieces using addition in modulo 6. The algorithm used is recursive back-tracking and the language of implementation is C++14. 
 
