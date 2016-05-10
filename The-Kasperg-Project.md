@@ -6,7 +6,9 @@ The project is dedicated to solving the IQLink puzzle. I received this game as a
 
 I explored several algorithms to do the job. From elegant(but dead slow) recursive back-track running on 1 CPU thread over  attempt to employ more sophisticated heuristics (too expensive to compute for each step) to end up with embedded loops using fast bitwise operators for state matching that use all threads of given CPU. The last algorithm was then ported to run on NVIDA GPU card using CUDA SDK. The quest ends by running the code on several hundreds of Amazon GPU instances (each having 1,536 CUDA cores).   
 
-As this game belongs to the NP class of computational problems the state space grows exponentially, soon reaching dimensions that cannot be tackled by any computing means. Even for decent size of 12 pieces on 24 pins we see high numbers of iterations so any unnecessary operation will introduce a major time delay. Below you can see the execution characteristics os finding all solutions to the most difficult problem no. 120. 
+As this game belongs to the NP class of computational problems the state space grows exponentially, soon reaching dimensions that cannot be tackled by any computing means. Even for decent size of 12 pieces on 24 pins we see high numbers of iterations so any unnecessary operation will introduce a major time delay. 
+
+Below are the execution characteristics of finding all solutions to the most difficult problem no. 120. 
 
 **Here is the game setup example (#51)**
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/Kasperg51.PNG)
