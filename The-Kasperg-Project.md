@@ -8,7 +8,7 @@ I explored several algorithms to do the job. From elegant(but dead slow) recursi
 
 As this game belongs to the NP class of computational problems the state space grows exponentially, soon reaching dimensions that cannot be tackled by any computing means. Even for decent size of 12 pieces on 24 pins we see high numbers of iterations so any unnecessary operation will introduce a major time delay. 
 
-Below are the execution characteristics of finding all solutions to the most difficult problem no. 120. 
+Below are the execution characteristics of solving the most difficult problem no. 120 on Intel Core i5 3350 @ 3.10 GHz (2 CPU Cores), GeForce GTX 460 (336 GPU Cores) and Amazon GPU Windows Instances cloud.
 
 **Here is the game setup example (#51)**
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/Kasperg51.PNG)
