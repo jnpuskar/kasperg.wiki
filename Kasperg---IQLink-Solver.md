@@ -1,6 +1,6 @@
 Welcome to Kasperg wiki!
 
-The project is dedicated to solving the IQLink puzzle. I received this game as a Christmas gift and soon I realized it will be more fun to solve programatically rather than manually. Finding the proper parametrization of the game was not trivial though. At the end I came up with the hexagonal model that implements rotation of pieces using addition in modulo 6. 
+The project is dedicated to solving the IQLink puzzle. I received this game as a Christmas gift and soon realized it will be more fun to solve programatically rather than manually. Finding the proper parametrization of the game was not trivial though. At the end I came up with the hexagonal model that implements rotation of pieces using addition in modulo 6. 
 
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/IQLink.jpg)
 
