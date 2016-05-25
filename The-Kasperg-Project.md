@@ -15,3 +15,6 @@ Below is a simplistic visualization console I implemented to display the problem
 
 **... and solution**
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/120.PNG)
+
+Employing GPU
+I decided to use NVIDIA's CUDA framework to come up with algorithm that finds all possible solutions of the IQLink game. The main challege was to develop a CUDA kernel in plain C that would build upon the states precomputaion used in CIqLinkBackTrackFast. At the end I stored the precomputed states as byte memory and used the raw byte buffer as input for the CUDA kernel. As of time of this project I had to use VS2013 as CUDA 7.5 does not support VS2015 compiler chain.  
