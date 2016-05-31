@@ -10,11 +10,11 @@ As this game belongs to the NP class of computational problems the state space g
 
 Below is a simplistic visualization console I implemented to display the problem setup and solution. Depicted is the most difficult game no. 120. Both CIqLinkBackTrackBrute and CIqLinkBackTrackHeuristic did not finish in 24 hrs due to high number of operations like recursion-stack copying and/or STL container usage. Optimized CIqLinkBackTrackFast that precomputes possible moves and implements evaluation as a bitwise operation on all CPU cores runs for less than 1 second (Intel Core i7 CPU).
 
-**Here is the game no. 120**
+**Game #120**
 
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/120e.PNG)
 
-**... and solution**
+**Game #120 solution**
 
 ![](https://github.com/jnpuskar/kasperg/blob/master/solver/pictures/120.PNG)
 
